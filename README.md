@@ -5,14 +5,14 @@
 <h1 align="center">NextGen Explorer</h1>
 
 <p align="center">
-  <strong>Modern, AI-Ready Windows 11 File Manager with Smart Split &amp; the Hyper Suite: HyperAI, HyperShell, HyperFetch, HyperTask, HyperSnip &amp; HyperUnlock</strong>
+  <strong>Modern, AI-Ready Windows 11 File Manager with Smart Split, Thumbnail Grid, Archive Browsing, HyperAI, HyperShell &amp; HyperUnlock</strong>
 </p>
 
 <p align="center">
   <a href="https://github.com/HasadyaTech/NextGenExplorer/releases/latest">
     <img src="https://img.shields.io/badge/Download-NextGenExplorer.msi-E87B35?style=for-the-badge&logo=windows&logoColor=white" alt="Download MSI" />
   </a>
-  <a href="https://www.virustotal.com/gui/file/6048046b395b465e5547fe8c5ee7c0046743d094551ca20d309d433018177a2c">
+  <a href="https://www.virustotal.com/gui/file/bfc020f9ba24ba235b4d3f48a496f1cb38afc2caf6a4a705f2dbb251a63ed202">
     <img src="https://img.shields.io/badge/VirusTotal-Inspect%20MSI-394EFF?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal Check" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-1A1A20?style=for-the-badge" alt="Windows 10/11 x64" />
@@ -53,11 +53,11 @@ We take user trust seriously:
 
 | File | SHA-256 Checksum | VirusTotal |
 |---|---|---|
-| `NextGenExplorer.msi` (`v1.0.0`) | `6048046b395b465e5547fe8c5ee7c0046743d094551ca20d309d433018177a2c` | [View VirusTotal Report](https://www.virustotal.com/gui/file/6048046b395b465e5547fe8c5ee7c0046743d094551ca20d309d433018177a2c) |
+| `NextGenExplorer.msi` (`v1.0.0`) | `bfc020f9ba24ba235b4d3f48a496f1cb38afc2caf6a4a705f2dbb251a63ed202` | [View VirusTotal Report](https://www.virustotal.com/gui/file/bfc020f9ba24ba235b4d3f48a496f1cb38afc2caf6a4a705f2dbb251a63ed202) |
 
 Verify locally in PowerShell after downloading:
 ```powershell
-(Get-FileHash .\NextGenExplorer.msi -Algorithm SHA256).Hash -eq "6048046B395B465E5547FE8C5EE7C0046743D094551CA20D309D433018177A2C"
+(Get-FileHash .\NextGenExplorer.msi -Algorithm SHA256).Hash -eq "BFC020F9BA24BA235B4D3F48A496F1CB38AFC2CAF6A4A705F2DBB251A63ED202"
 ```
 
 > **Windows SmartScreen note:** Because this initial release is not yet signed with a paid EV code-signing certificate, Windows SmartScreen may show *"Windows protected your PC"*. You can verify the SHA-256 hash above and inspect the VirusTotal report, then click **More info â†’ Run anyway** to install.
@@ -75,14 +75,11 @@ Verify locally in PowerShell after downloading:
 - **Quick Preview Pane**: Live preview for images, code/text files, and audio metadata (Title, Artist, Album, Duration).
 - **Deep Subfolder Search**: Filter the current folder instantly or toggle **Deep** for recursive indexed subfolder search.
 - **HyperUnlock (File Unlocker)**: Right-click any locked file or folder â†’ **Unlock (Who's using this?)** to inspect locking processes via the Windows Restart Manager API, end processes, or **Unlock & Delete**.
-- **Pin to Quick Access & System Tray**: Pin favorite folders to the sidebar, keep downloads running in the System Tray, and enable *"Open in NextGen Explorer"* in the Windows right-click menu or *"Start with Windows"* from **Settings**.
+- **Pin to Quick Access & System Tray**: Pin favorite folders to the sidebar, quick-launch from the System Tray, and enable *"Open in NextGen Explorer"* in the Windows right-click menu or *"Start with Windows"* from **Settings**.
 
 ### Built-in Hyper Suite & Offline AI
 - **HyperAI (Offline Explorer Assistant)**: Works **100% offline** with zero API key or internet required â€” ask `"largest files"`, `"files over 50mb"`, `"modified today"`, `"find duplicates"` (SHA-256), `"empty folders"`, `"disk usage"`, `"organize"`, `"permissions"`, or `"powershell"`. Optionally connect local **Ollama** or any OpenAI-compatible model for open-ended chat and screenshot analysis.
 - **HyperShell (Multi-Tab ConPTY Terminal)**: Run PowerShell 7, Windows PowerShell, and CMD tabs â€” or right-click any folder â†’ **Open in Terminal**.
-- **HyperTask (Task Manager)**: Live process tree, hang detection, search/filter, column sorting, Windows Services control, reversible Startup Apps toggle, and real-time CPU, RAM, GPU, Disk, and Network charts.
-- **HyperFetch (Download Manager)**: Multi-connection segmented HTTP/HTTPS downloads with pause/resume, automatic retry, and SHA-256 verification.
-- **HyperSnip (Screen Capture & OCR)**: Multi-monitor rectangle, full-screen, and window capture with **Text**, **Arrow**, **Rectangle**, **Pixelate/Redact**, **Windows OCR (Copy Text)**, and **AI Analyze**.
 
 ---
 
