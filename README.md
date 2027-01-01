@@ -12,7 +12,7 @@
   <a href="https://github.com/HasadyaTech/NextGenExplorer/releases/latest">
     <img src="https://img.shields.io/badge/Download-NextGenExplorer.msi-E87B35?style=for-the-badge&logo=windows&logoColor=white" alt="Download MSI" />
   </a>
-  <a href="https://www.virustotal.com/gui/file/bfc020f9ba24ba235b4d3f48a496f1cb38afc2caf6a4a705f2dbb251a63ed202">
+  <a href="https://www.virustotal.com/gui/file/8e74e1c9f1c809df8b9cb7fd0e60cc6a2a7fd11439798bb64e533cc38bd2772d">
     <img src="https://img.shields.io/badge/VirusTotal-Inspect%20MSI-394EFF?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal Check" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-1A1A20?style=for-the-badge" alt="Windows 10/11 x64" />
@@ -53,11 +53,11 @@ We take user trust seriously:
 
 | File | SHA-256 Checksum | VirusTotal |
 |---|---|---|
-| `NextGenExplorer.msi` (`v1.0.0`) | `bfc020f9ba24ba235b4d3f48a496f1cb38afc2caf6a4a705f2dbb251a63ed202` | [View VirusTotal Report](https://www.virustotal.com/gui/file/bfc020f9ba24ba235b4d3f48a496f1cb38afc2caf6a4a705f2dbb251a63ed202) |
+| `NextGenExplorer.msi` (`v1.0.0`) | `8e74e1c9f1c809df8b9cb7fd0e60cc6a2a7fd11439798bb64e533cc38bd2772d` | [View VirusTotal Report](https://www.virustotal.com/gui/file/8e74e1c9f1c809df8b9cb7fd0e60cc6a2a7fd11439798bb64e533cc38bd2772d) |
 
 Verify locally in PowerShell after downloading:
 ```powershell
-(Get-FileHash .\NextGenExplorer.msi -Algorithm SHA256).Hash -eq "BFC020F9BA24BA235B4D3F48A496F1CB38AFC2CAF6A4A705F2DBB251A63ED202"
+(Get-FileHash .\NextGenExplorer.msi -Algorithm SHA256).Hash -eq "8E74E1C9F1C809DF8B9CB7FD0E60CC6A2A7FD11439798BB64E533CC38BD2772D"
 ```
 
 > **Windows SmartScreen note:** Because this initial release is not yet signed with a paid EV code-signing certificate, Windows SmartScreen may show *"Windows protected your PC"*. You can verify the SHA-256 hash above and inspect the VirusTotal report, then click **More info â†’ Run anyway** to install.
@@ -69,7 +69,7 @@ Verify locally in PowerShell after downloading:
 ### Next-Generation File Explorer
 - **Smart Split Dual-Pane**: Opens cleanly in single-pane mode and **automatically opens a destination pane** whenever you press Copy (`Ctrl+C`) or Cut (`Ctrl+X`), complete with a one-click **Paste Here** banner (`Esc` or `âœ•` cancels cleanly). Manual **Split View** is always one click away.
 - **Modern Windows 11 Design**: Integrated custom title bar, native rounded corners, **automatic Windows Light / Dark theme sync**, 5 live accent colors, and responsive **AutoSize** columns.
-- **Details & Thumbnail Grid Views**: Switch between natural-sorted Details columns and an async-decoded **Thumbnail Grid** for photos.
+- **Details & Thumbnail Grid Views**: Switch between natural-sorted Details columns and a native Windows Shell **Thumbnail Grid** (IShellItemImageFactory) for videos, PDFs, Office docs, images, and folders.
 - **Archive Browsing & ZIP Tools**: Double-click `.zip`, `.7z`, `.rar`, or `.tar` files to browse inside them like folders; right-click to **Compress to ZIP** or **Extract Here**.
 - **Bulk Rename & Undo (`Ctrl+Z`)**: Select multiple files and press `F2` for live-preview Find & Replace or Number Sequence renaming; press `Ctrl+Z` to undo Rename, Move, or Copy operations.
 - **Quick Preview Pane**: Live preview for images, code/text files, and audio metadata (Title, Artist, Album, Duration).
