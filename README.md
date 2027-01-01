@@ -12,7 +12,7 @@
   <a href="https://github.com/HasadyaTech/NextGenExplorer/releases/latest">
     <img src="https://img.shields.io/badge/Download-NextGenExplorer.msi-E87B35?style=for-the-badge&logo=windows&logoColor=white" alt="Download MSI" />
   </a>
-  <a href="https://www.virustotal.com/gui/file/8e74e1c9f1c809df8b9cb7fd0e60cc6a2a7fd11439798bb64e533cc38bd2772d">
+  <a href="https://www.virustotal.com/gui/file/b55fd6e497d1224debf532d50f311a9bfbbdf0714ba691dccc91627c50c63891">
     <img src="https://img.shields.io/badge/VirusTotal-Inspect%20MSI-394EFF?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal Check" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-1A1A20?style=for-the-badge" alt="Windows 10/11 x64" />
@@ -53,11 +53,11 @@ We take user trust seriously:
 
 | File | SHA-256 Checksum | VirusTotal |
 |---|---|---|
-| `NextGenExplorer.msi` (`v1.0.0`) | `8e74e1c9f1c809df8b9cb7fd0e60cc6a2a7fd11439798bb64e533cc38bd2772d` | [View VirusTotal Report](https://www.virustotal.com/gui/file/8e74e1c9f1c809df8b9cb7fd0e60cc6a2a7fd11439798bb64e533cc38bd2772d) |
+| `NextGenExplorer.msi` (`v1.0.0`) | `b55fd6e497d1224debf532d50f311a9bfbbdf0714ba691dccc91627c50c63891` | [View VirusTotal Report](https://www.virustotal.com/gui/file/b55fd6e497d1224debf532d50f311a9bfbbdf0714ba691dccc91627c50c63891) |
 
 Verify locally in PowerShell after downloading:
 ```powershell
-(Get-FileHash .\NextGenExplorer.msi -Algorithm SHA256).Hash -eq "8E74E1C9F1C809DF8B9CB7FD0E60CC6A2A7FD11439798BB64E533CC38BD2772D"
+(Get-FileHash .\NextGenExplorer.msi -Algorithm SHA256).Hash -eq "B55FD6E497D1224DEBF532D50F311A9BFBBDF0714BA691DCCC91627C50C63891"
 ```
 
 > **Windows SmartScreen note:** Because this initial release is not yet signed with a paid EV code-signing certificate, Windows SmartScreen may show *"Windows protected your PC"*. You can verify the SHA-256 hash above and inspect the VirusTotal report, then click **More info â†’ Run anyway** to install.
@@ -75,7 +75,7 @@ Verify locally in PowerShell after downloading:
 - **Quick Preview Pane**: Live preview for images, code/text files, and audio metadata (Title, Artist, Album, Duration).
 - **Deep Subfolder Search**: Filter the current folder instantly or toggle **Deep** for recursive indexed subfolder search.
 - **HyperUnlock (File Unlocker)**: Right-click any locked file or folder â†’ **Unlock (Who's using this?)** to inspect locking processes via the Windows Restart Manager API, end processes, or **Unlock & Delete**.
-- **Pin to Quick Access & System Tray**: Pin favorite folders to the sidebar, quick-launch from the System Tray, and enable *"Open in NextGen Explorer"* in the Windows right-click menu or *"Start with Windows"* from **Settings**.
+- **Pin to Quick Access & System Tray**: Pin favorite folders to the sidebar, quick-launch from the System Tray, and enable *"Open in NextGen Explorer"* in the Windows right-click menu, *"Start with Windows"*, or set as **Default File Manager** (100% reversible) from **Settings**. Includes **OneDrive / Cloud Files** sync status badges and **Network Share (`\\server\share`)** quick-connect.
 
 ### Built-in Hyper Suite & Offline AI
 - **HyperAI (Offline Explorer Assistant)**: Works **100% offline** with zero API key or internet required â€” ask `"largest files"`, `"files over 50mb"`, `"modified today"`, `"find duplicates"` (SHA-256), `"empty folders"`, `"disk usage"`, `"organize"`, `"permissions"`, or `"powershell"`. Optionally connect local **Ollama** or any OpenAI-compatible model for open-ended chat and screenshot analysis.
